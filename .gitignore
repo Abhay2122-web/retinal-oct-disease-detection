@@ -1,0 +1,29 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.cache/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# Ignore model checkpoints except the final submission model
+*.pth
+!models/resnet18_submission_final_best.pth
+
+# Ignore generated outputs except final submission artifacts
+outputs/*
+!outputs/.gitkeep
+!outputs/resnet18_submission_final_metrics.json
+!outputs/resnet18_submission_final_confusion_matrix.png
+!outputs/resnet18_submission_final_training_curves.png
+!outputs/resnet18_submission_final_training_history.csv
+!outputs/resnet18_submission_final_test_predictions.csv
+
+# Ignore downloaded dataset files
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
